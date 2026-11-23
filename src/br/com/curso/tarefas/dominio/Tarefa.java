@@ -4,6 +4,7 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 
 public class Tarefa {
+    private String obterDataLimite;
     private String  Texto;
     private String codigo;
     private String titulo;
