@@ -1,0 +1,16 @@
+Classe: AplicacaoGestorTarefas
+Pacote: br.com.curso.tarefas
+Responsabilidade: iniciar o programa e criar os objetos iniciai
+
+Classe: Tarefa
+Pacote:br.com.curso.tarefas.dominio
+Responsabilidade:representar uma tarefa
+
+Classe: Responsavel
+Pacote:br.com.curso.tarefas.dominio
+Responsabilidade:representar uma pessoa responsável
+
+
+br.com.curso.tarefas.AplicacaoGestorTarefas
+br.com.curso.tarefas.dominio.Tarefa
+br.com.curso.tarefas.dominio.Responsavel
