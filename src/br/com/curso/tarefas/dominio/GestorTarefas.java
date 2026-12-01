@@ -1,3 +1,4 @@
+
 package br.com.curso.tarefas.dominio;
 
 import java.util.ArrayList;
@@ -21,6 +22,18 @@ public class GestorTarefas {
                 tarefa.iniciar();
             }
         }
+    }
+
+    public int contarPendentes() {
+        int quantidade = 0;
+
+        for (Tarefa tarefa : tarefas) {
+            if (tarefa.estaPendente()) {
+                quantidade++;
+            }
+        }
+
+        return quantidade;
     }
 
     public void exibirTarefasDoResponsavel(String matricula) {
