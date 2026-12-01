@@ -1,11 +1,9 @@
 # Gestor de Tarefas
 
-Projeto em Java para gerenciamento de tarefas e responsaveis.
+Descrição: Gestor de tarefas em Java para praticar Git.
 
-## Como compilar e executar
+## Como executar
 
-No Git Bash, na raiz do projeto:
+1. Compile com javac, gerando as classes na pasta out.
+2. Execute a classe br.com.curso.tarefas.AplicacaoGestorTarefas.
 
-mkdir -p out
-javac -d out $(find src -name "*.java")
-java -cp out br.com.curso.tarefas.AplicacaoGestorTarefas
