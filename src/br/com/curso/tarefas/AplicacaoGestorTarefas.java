@@ -78,8 +78,8 @@ public class AplicacaoGestorTarefas {
         System.out.println("-----------------------------------");
 
         // Iniciar todas as tarefas pendentes
+        System.out.println("Tarefas pendentes: " + gestor.contarPendentes());
         gestor.iniciarTarefasPendentes();
-
         // Fluxo da primeira tarefa
         if (tarefaRevisarRequisitos.estaEmAndamento()) {
             System.out.println("Tarefa 1 iniciada com sucesso.");
@@ -87,13 +87,12 @@ public class AplicacaoGestorTarefas {
 
         for (int hora = 1; hora <= 3; hora++) {
 
-            boolean registrou =
-                    tarefaRevisarRequisitos.registrarHoraTrabalhada();
+            boolean registrou = tarefaRevisarRequisitos.registrarHoraTrabalhada();
 
             if (registrou) {
                 System.out.println(
                         "Hora registrada (Tarefa 1): "
-                        + tarefaRevisarRequisitos.obterHorasRealizadas());
+                                + tarefaRevisarRequisitos.obterHorasRealizadas());
             }
         }
 
@@ -112,9 +111,9 @@ public class AplicacaoGestorTarefas {
 
             System.out.println(
                     tarefaImplementarTela.obterTitulo()
-                    + ": "
-                    + tarefaImplementarTela.obterHorasRealizadas()
-                    + " hora(s) trabalhada(s)");
+                            + ": "
+                            + tarefaImplementarTela.obterHorasRealizadas()
+                            + " hora(s) trabalhada(s)");
         }
 
         System.out.println("Situação final da Tarefa 2: "
@@ -170,23 +169,23 @@ public class AplicacaoGestorTarefas {
 
         System.out.println(
                 tarefaRevisarRequisitos.obterCodigo()
-                + " - "
-                + tarefaRevisarRequisitos.obterTitulo()
-                + " - "
-                + tarefaRevisarRequisitos.obterSituacao());
+                        + " - "
+                        + tarefaRevisarRequisitos.obterTitulo()
+                        + " - "
+                        + tarefaRevisarRequisitos.obterSituacao());
 
         System.out.println(
                 tarefaImplementarTela.obterCodigo()
-                + " - "
-                + tarefaImplementarTela.obterTitulo()
-                + " - "
-                + tarefaImplementarTela.obterSituacao());
+                        + " - "
+                        + tarefaImplementarTela.obterTitulo()
+                        + " - "
+                        + tarefaImplementarTela.obterSituacao());
 
         System.out.println(
                 tarefaValidarAplicacao.obterCodigo()
-                + " - "
-                + tarefaValidarAplicacao.obterTitulo()
-                + " - "
-                + tarefaValidarAplicacao.obterSituacao());
+                        + " - "
+                        + tarefaValidarAplicacao.obterTitulo()
+                        + " - "
+                        + tarefaValidarAplicacao.obterSituacao());
     }
 }
