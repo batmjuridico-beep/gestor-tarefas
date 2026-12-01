@@ -1,11 +1,9 @@
- package br.com.curso.tarefas.dominio;
+package br.com.curso.tarefas.dominio;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
 
 public class Tarefa {
-    private String obterDataLimite;
-    private String  Texto;
     private String codigo;
     private String titulo;
     private String descricao;
@@ -15,7 +13,7 @@ public class Tarefa {
     private boolean concluida;
     private LocalDate dataLimite;
     private BigDecimal custoEstimado;
-    private Responsavel responsavel;  
+    private Responsavel responsavel;
 
     public void cadastrar(
             String codigo,
@@ -44,6 +42,18 @@ public class Tarefa {
 
     public String obterTitulo() {
         return titulo;
+    }
+
+    public String obterDescricao() {
+        return descricao;
+    }
+
+    public LocalDate obterDataLimite() {
+        return dataLimite;
+    }
+
+    public boolean estaPendente() {
+        return !emAndamento && !concluida;
     }
 
     public int obterEstimativaHoras() {
@@ -104,6 +114,11 @@ public class Tarefa {
         return codigo.equals(codigoInformado);
     }
 
+    public boolean possuiResponsavel(String matricula) {
+        return responsavel != null
+                && responsavel.obterMatricula().equals(matricula);
+    }
+
     public boolean possuiCustoAcimaDe(BigDecimal limite) {
         return custoEstimado.compareTo(limite) > 0;
     }
@@ -117,5 +132,5 @@ public class Tarefa {
             return "PENDENTE";
         }
     }
-    
+
 }
