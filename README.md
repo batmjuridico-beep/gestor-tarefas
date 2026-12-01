@@ -13,6 +13,7 @@ Descrição: Gestor de tarefas comuns e urgentes para acompanhar o trabalho de u
 - Cadastro de responsáveis
 - Cadastro de tarefas comuns e urgentes
 - Busca de tarefa por código
+- Contagem de tarefas por situação
 
 ## Autoria
 
