@@ -6,6 +6,7 @@ Descrição: Gestor de tarefas comuns e urgentes para acompanhar o trabalho de u
 
 1. Compile com javac, gerando as classes na pasta out.
 2. Execute a classe br.com.curso.tarefas.AplicacaoGestorTarefas.
+3. Confira o resumo das tarefas no terminal.
 
 ## Funcionalidades
 
