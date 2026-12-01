@@ -25,3 +25,4 @@ Projeto didático mantido por Bruno Teixeira.
 - Listar tarefas por responsável
 - Exportar a lista de tarefas
 - Gerar relatório por responsável
+- Destacar tarefas atrasadas
