@@ -60,6 +60,18 @@ public class GestorTarefas {
         return quantidade;
     }
 
+    public int contarTarefasDoResponsavel(String matricula) {
+        int quantidade = 0;
+
+        for (Tarefa tarefa : tarefas) {
+            if (tarefa.possuiResponsavel(matricula)) {
+                quantidade++;
+            }
+        }
+
+        return quantidade;
+    }
+
     public void exibirTarefasDoResponsavel(String matricula) {
         for (Tarefa tarefa : tarefas) {
             if (tarefa.possuiResponsavel(matricula)) {
