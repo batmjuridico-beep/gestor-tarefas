@@ -79,7 +79,10 @@ public class AplicacaoGestorTarefas {
 
         // Iniciar todas as tarefas pendentes
         System.out.println("Tarefas pendentes: " + gestor.contarPendentes());
-        gestor.iniciarTarefasPendentes();
+        gestor.iniciarTarefasPendentes(); 
+
+        System.out.println(
+                "Tarefas em andamento: " + gestor.contarEmAndamento());
         // Fluxo da primeira tarefa
         if (tarefaRevisarRequisitos.estaEmAndamento()) {
             System.out.println("Tarefa 1 iniciada com sucesso.");
