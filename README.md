@@ -1,6 +1,6 @@
  # Gestor de Tarefas
 
-Descrição: TEXTO PROVISORIO - NAO PUBLICAR.
+Descrição: Gestor de tarefas comuns e urgentes para acompanhar o trabalho de uma equipe.
 
 ## Como executar
 
