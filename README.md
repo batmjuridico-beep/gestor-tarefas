@@ -1,6 +1,6 @@
  # Gestor de Tarefas
  
-Descrição: Gestor de tarefas em Java para acompanhar o trabalho de uma equipe.
+Descrição: Gestor de tarefas em Java para acompanhar uma equipe, com contagem por situação.
 
 ## Como executar
 
