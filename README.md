@@ -21,3 +21,5 @@ Projeto didático mantido por Bruno Teixeira.
 
 - Contar tarefas por situação
 - Listar tarefas por responsável
+- Exportar a lista de tarefas
+- Gerar relatório por responsável
