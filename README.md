@@ -1,5 +1,5 @@
  # Gestor de Tarefas
- 
+
 Descrição: Gestor de tarefas em Java para acompanhar uma equipe, com contagem por situação.
 
 ## Como executar
@@ -26,3 +26,9 @@ Projeto didático mantido por Bruno Teixeira.
 - Exportar a lista de tarefas
 - Gerar relatório por responsável
 - Destacar tarefas atrasadas
+
+
+## Requisitos
+
+- Git Bash
+- JDK 21
